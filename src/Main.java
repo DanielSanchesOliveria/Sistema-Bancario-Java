@@ -8,7 +8,6 @@ void main() {
     System.out.println("digite seu saldo inicial");
     double saldo_usu = scanner.nextDouble();
 
-
     int operacao = -1;
 
     while (operacao != 0) {
